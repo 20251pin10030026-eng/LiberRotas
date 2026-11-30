@@ -136,43 +136,39 @@ window.LIBERROTAS_ASSETS = {
 
         'ods-01': {
             numero: 1,
-            arquivo: 'assets/images/ods/ods-01.png',
+            arquivo: 'assets/images/ODS/ods-01.png',
             titulo: 'Erradicação da pobreza',
             alt: 'ODS 1 - Erradicação da pobreza',
             descricao: 'Ampliação das oportunidades de geração de renda e inclusão produtiva de pessoas em situação de vulnerabilidade social.',
-            link: 'https://brasil.un.org/pt-br/sdgs/1'
         },
 
         'ods-03': {
             numero: 3,
-            arquivo: 'assets/images/ods/ods-03.png',
+            arquivo: 'assets/images/ODS/ods-03.png',
             titulo: 'Saúde e bem-estar',
             alt: 'ODS 3 - Saúde e bem-estar',
             descricao: 'Apoio à inclusão social, à autonomia e à participação produtiva de pessoas acompanhadas pela Rede de Atenção Psicossocial (RAPS).',
-            link: 'https://brasil.un.org/pt-br/sdgs/3'
         },
 
         'ods-08': {
             numero: 8,
-            arquivo: 'assets/images/ods/ods-08.png',
+            arquivo: 'assets/images/ODS/ods-08.png',
             titulo: 'Trabalho decente e crescimento econômico',
             alt: 'ODS 8 - Trabalho decente e crescimento econômico',
             descricao: 'Fortalecimento do empreendedorismo, da economia solidária, do trabalho digno e da geração de renda.',
-            link: 'https://brasil.un.org/pt-br/sdgs/8'
         },
 
         'ods-09': {
             numero: 9,
-            arquivo: 'assets/images/ods/ods-09.png',
+            arquivo: 'assets/images/ODS/ods-09.png',
             titulo: 'Indústria, inovação e infraestrutura',
             alt: 'ODS 9 - Indústria, inovação e infraestrutura',
             descricao: 'Desenvolvimento de soluções tecnológicas para ampliar o acesso dos pequenos empreendedores à economia digital.',
-            link: 'https://brasil.un.org/pt-br/sdgs/9'
         },
 
         'ods-10': {
             numero: 10,
-            arquivo: 'assets/images/ods/ods-10.png',
+            arquivo: 'assets/images/ODS/ods-10.png',
             titulo: 'Redução das desigualdades',
             alt: 'ODS 10 - Redução das desigualdades',
             descricao: 'Promoção da inclusão econômica e social, buscando reduzir barreiras de acesso às oportunidades e aos mercados.',
@@ -181,29 +177,26 @@ window.LIBERROTAS_ASSETS = {
 
         'ods-11': {
             numero: 11,
-            arquivo: 'assets/images/ods/ods-11.png',
+            arquivo: 'assets/images/ODS/ods-11.png',
             titulo: 'Cidades e comunidades sustentáveis',
             alt: 'ODS 11 - Cidades e comunidades sustentáveis',
             descricao: 'Valorização das feiras regionais, da cultura local, dos espaços comunitários e das iniciativas de desenvolvimento territorial.',
-            link: 'https://brasil.un.org/pt-br/sdgs/11'
         },
 
         'ods-12': {
             numero: 12,
-            arquivo: 'assets/images/ods/ods-12.png',
+            arquivo: 'assets/images/ODS/ods-12.png',
             titulo: 'Consumo e produção responsáveis',
             alt: 'ODS 12 - Consumo e produção responsáveis',
             descricao: 'Incentivo ao consumo consciente, à produção artesanal responsável e à valorização dos produtores locais.',
-            link: 'https://brasil.un.org/pt-br/sdgs/12'
         },
 
         'ods-17': {
             numero: 17,
-            arquivo: 'assets/images/ods/ods-17.png',
+            arquivo: 'assets/images/ODS/ods-17.png',
             titulo: 'Parcerias e meios de implementação',
             alt: 'ODS 17 - Parcerias e meios de implementação',
             descricao: 'Estímulo à cooperação entre universidades, instituições públicas, organizações sociais, empreendedores e comunidades.',
-            link: 'https://brasil.un.org/pt-br/sdgs/17'
         }
 
     }
