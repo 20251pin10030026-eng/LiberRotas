@@ -127,6 +127,7 @@ window.LIBERROTAS_ASSETS = {
 
     },
 
+    
     /* ======================================================
        03. OBJETIVOS DE DESENVOLVIMENTO SUSTENTÁVEL
        LIBERROTAS — AGENDA 2030
@@ -136,67 +137,122 @@ window.LIBERROTAS_ASSETS = {
 
         'ods-01': {
             numero: 1,
-            arquivo: 'assets/images/ODS/ods-01.png',
+            arquivo: 'assets/img/ODS/ods-01.png',
             titulo: 'Erradicação da pobreza',
             alt: 'ODS 1 - Erradicação da pobreza',
-            descricao: 'Ampliação das oportunidades de geração de renda e inclusão produtiva de pessoas em situação de vulnerabilidade social.',
+
+            metas: [
+                {
+                    codigo: '1.4',
+                    titulo: 'Acesso a recursos econômicos e tecnologias',
+                    descricao: 'O LiberRotas busca ampliar o acesso de pessoas em situação de vulnerabilidade às oportunidades econômicas, oferecendo ferramentas digitais para divulgação de produtos, comercialização e geração de renda.'
+                }
+            ]
         },
 
         'ods-03': {
             numero: 3,
-            arquivo: 'assets/images/ODS/ods-03.png',
+            arquivo: 'assets/img/ODS/ods-03.png',
             titulo: 'Saúde e bem-estar',
             alt: 'ODS 3 - Saúde e bem-estar',
-            descricao: 'Apoio à inclusão social, à autonomia e à participação produtiva de pessoas acompanhadas pela Rede de Atenção Psicossocial (RAPS).',
+
+            metas: [
+                {
+                    codigo: '3.4',
+                    titulo: 'Promoção da saúde mental e do bem-estar',
+                    descricao: 'A plataforma busca apoiar indiretamente a inclusão produtiva, a autonomia e a participação social de pessoas acompanhadas pela Rede de Atenção Psicossocial (RAPS), valorizando suas capacidades e seu protagonismo.'
+                }
+            ]
         },
 
         'ods-08': {
             numero: 8,
-            arquivo: 'assets/images/ODS/ods-08.png',
+            arquivo: 'assets/img/ODS/ods-08.png',
             titulo: 'Trabalho decente e crescimento econômico',
             alt: 'ODS 8 - Trabalho decente e crescimento econômico',
-            descricao: 'Fortalecimento do empreendedorismo, da economia solidária, do trabalho digno e da geração de renda.',
+
+            metas: [
+                {
+                    codigo: '8.3',
+                    titulo: 'Empreendedorismo e atividades produtivas',
+                    descricao: 'Por meio de vitrines digitais, divulgação de produtos, localização de feiras e campanhas de incentivo, o LiberRotas busca fortalecer os pequenos empreendimentos, a economia solidária e a geração de renda.'
+                }
+            ]
         },
 
         'ods-09': {
             numero: 9,
-            arquivo: 'assets/images/ODS/ods-09.png',
+            arquivo: 'assets/img/ODS/ods-09.png',
             titulo: 'Indústria, inovação e infraestrutura',
             alt: 'ODS 9 - Indústria, inovação e infraestrutura',
-            descricao: 'Desenvolvimento de soluções tecnológicas para ampliar o acesso dos pequenos empreendedores à economia digital.',
+
+            metas: [
+                {
+                    codigo: '9.3',
+                    titulo: 'Integração dos pequenos empreendimentos aos mercados',
+                    descricao: 'O LiberRotas utiliza recursos tecnológicos para aproximar pequenos produtores dos consumidores, digitalizar atividades comerciais e facilitar sua inserção em novos mercados.'
+                }
+            ]
         },
 
         'ods-10': {
             numero: 10,
-            arquivo: 'assets/images/ODS/ods-10.png',
+            arquivo: 'assets/img/ODS/ods-10.png',
             titulo: 'Redução das desigualdades',
             alt: 'ODS 10 - Redução das desigualdades',
-            descricao: 'Promoção da inclusão econômica e social, buscando reduzir barreiras de acesso às oportunidades e aos mercados.',
-            link: 'https://brasil.un.org/pt-br/sdgs/10'
+
+            metas: [
+                {
+                    codigo: '10.2',
+                    titulo: 'Inclusão social e econômica',
+                    descricao: 'O projeto busca reduzir barreiras de acesso às oportunidades econômicas, promovendo a participação de empreendedores em situação de vulnerabilidade e valorizando a diversidade, a dignidade e a autonomia.'
+                }
+            ]
         },
 
         'ods-11': {
             numero: 11,
-            arquivo: 'assets/images/ODS/ods-11.png',
+            arquivo: 'assets/img/ODS/ods-11.png',
             titulo: 'Cidades e comunidades sustentáveis',
             alt: 'ODS 11 - Cidades e comunidades sustentáveis',
-            descricao: 'Valorização das feiras regionais, da cultura local, dos espaços comunitários e das iniciativas de desenvolvimento territorial.',
+
+            metas: [
+                {
+                    codigo: '11.a',
+                    titulo: 'Integração econômica e social dos territórios',
+                    descricao: 'O mapeamento de feiras, a localização de empreendedores e a organização de rotas facilitam a conexão entre consumidores e produtores locais, com potencial para fortalecer a economia regional.'
+                }
+            ]
         },
 
         'ods-12': {
             numero: 12,
-            arquivo: 'assets/images/ODS/ods-12.png',
+            arquivo: 'assets/img/ODS/ods-12.png',
             titulo: 'Consumo e produção responsáveis',
             alt: 'ODS 12 - Consumo e produção responsáveis',
-            descricao: 'Incentivo ao consumo consciente, à produção artesanal responsável e à valorização dos produtores locais.',
+
+            metas: [
+                {
+                    codigo: '12.8',
+                    titulo: 'Informação e conscientização sobre sustentabilidade',
+                    descricao: 'A plataforma possui potencial para incentivar escolhas de consumo conscientes por meio da valorização dos produtores locais e da divulgação de informações sobre a origem e as práticas sustentáveis de produção. Esta contribuição depende do desenvolvimento e da disponibilização dessas informações.'
+                }
+            ]
         },
 
         'ods-17': {
             numero: 17,
-            arquivo: 'assets/images/ODS/ods-17.png',
+            arquivo: 'assets/img/ODS/ods-17.png',
             titulo: 'Parcerias e meios de implementação',
             alt: 'ODS 17 - Parcerias e meios de implementação',
-            descricao: 'Estímulo à cooperação entre universidades, instituições públicas, organizações sociais, empreendedores e comunidades.',
+
+            metas: [
+                {
+                    codigo: '17.17',
+                    titulo: 'Parcerias públicas e com a sociedade civil',
+                    descricao: 'O LiberRotas busca estimular a cooperação entre instituições de ensino, organizações de economia solidária, instituições públicas e empreendedores, articulando recursos, conhecimento e tecnologia para a inclusão produtiva.'
+                }
+            ]
         }
 
     }
@@ -221,16 +277,9 @@ window.LIBERROTAS_AGENDA2030 = {
         da economia solidária.
     `,
 
-    complemento: `
-        Nossa proposta é conectar pessoas, empreendedores,
-        instituições e comunidades, ampliando oportunidades
-        e contribuindo para um desenvolvimento econômico
-        mais inclusivo, justo e sustentável.
-    `,
-
-    quantidade: Object.keys(window.LIBERROTAS_ASSETS.ods).length,
-
-    linkOficial: 'https://brasil.un.org/pt-br/sdgs',
+    quantidade: Object.keys(
+        window.LIBERROTAS_ASSETS.ods
+    ).length,
 
     fonte: 'Organização das Nações Unidas — Agenda 2030'
 
@@ -248,26 +297,56 @@ window.renderLiberRotasODS = function () {
         window.LIBERROTAS_ASSETS.ods
     );
 
-    const imagens = objetivos.map(ods => `
+    const itens = objetivos.map(ods => {
 
-        <a
-            href="${ods.link}"
-            target="_blank"
-            rel="noopener noreferrer"
-            title="${ods.titulo}: ${ods.descricao}"
-            aria-label="${ods.alt} — consultar no site da ONU"
-        >
-            <img
-                src="${ods.arquivo}"
-                alt="${ods.alt}"
-                width="200"
-                height="200"
-                loading="lazy"
-                decoding="async"
-            >
-        </a>
+        const metas = ods.metas.map(meta => `
 
-    `).join('');
+            <div class="ods-meta">
+
+                <h4>
+                    Meta ${meta.codigo} — ${meta.titulo}
+                </h4>
+
+                <p>
+                    ${meta.descricao}
+                </p>
+
+            </div>
+
+        `).join('');
+
+        return `
+
+            <div class="ods-item">
+
+                <div class="ods-image">
+
+                    <img
+                        src="${ods.arquivo}"
+                        alt="${ods.alt}"
+                        width="150"
+                        height="150"
+                        loading="lazy"
+                        decoding="async"
+                    >
+
+                </div>
+
+                <div class="ods-description">
+
+                    <h3>
+                        ODS ${ods.numero} — ${ods.titulo}
+                    </h3>
+
+                    ${metas}
+
+                </div>
+
+            </div>
+
+        `;
+
+    }).join('');
 
     return `
 
@@ -289,25 +368,22 @@ window.renderLiberRotasODS = function () {
                 ${agenda.descricao}
             </p>
 
-            <div class="ods-grid">
-                ${imagens}
+            <div class="ods-list">
+                ${itens}
             </div>
 
             <p class="ods-caption">
-                ${agenda.quantidade} Objetivos de
-                Desenvolvimento Sustentável relacionados
-                à proposta social e tecnológica do LiberRotas.
+                ${agenda.quantidade} Objetivos de Desenvolvimento
+                Sustentável relacionados à proposta social e
+                tecnológica do LiberRotas.
             </p>
 
-            <a
-                class="ods-more"
-                href="${agenda.linkOficial}"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Conheça os Objetivos de Desenvolvimento
-                Sustentável
-            </a>
+            <p class="ods-caption">
+                Fonte das metas: ${agenda.fonte}.
+                As contribuições descritas representam o
+                alinhamento do projeto às metas selecionadas,
+                não uma certificação de cumprimento.
+            </p>
 
         </section>
 
@@ -333,7 +409,7 @@ window.mountLiberRotasODS = function () {
 
 };
 
-/* Executa após o carregamento inicial da página. */
+/* Executa após o carregamento da página. */
 
 if (document.readyState === 'loading') {
 
@@ -354,4 +430,3 @@ if (document.readyState === 'loading') {
    Tecnologia que conecta oportunidades
    e transforma realidades.
    ========================================================== */
-
